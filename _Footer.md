@@ -1,2 +1,2 @@
 ---
-(a) Coding Log
+Learning Path  | Coding Log
